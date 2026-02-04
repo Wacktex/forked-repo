@@ -129,3 +129,5 @@ Notable contributions:
 * [fr](http://fr.pinout.xyz/) - [@RogueM](https://github.com/RogueM) and [@smileyn64](https://github.com/smileyn64)
 * [it](http://it.pinout.xyz/) - [@LizardM4](https://github.com/LizardM4)
 * [tr](http://tr.pinout.xyz/) - [@Ardakilic](https://github.com/Ardakilic)
+
+Experiment 3 - Fork and Pull by Manas
